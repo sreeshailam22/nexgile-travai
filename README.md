@@ -1,6 +1,11 @@
 # Nexgile-TravAI — AI Travel & Hospitality Management Portal
 
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/sreeshailam22/nexgile-travai)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/sreeshailam22/nexgile-travai&root-directory=frontend&env=VITE_API_URL&envDescription=Live%20FastAPI%20backend%20URL%20(e.g.%20https://nexgile-travai-api.onrender.com))
+
 A complete, locally hosted, **zero-API-key** enterprise SaaS platform covering every module in the **Nexgile-TravAI Functional Requirements** specification. Built with **React 18 + Vite + Tailwind CSS + Recharts** on the frontend and **Python FastAPI + SQLAlchemy + SQLite (34 relational tables)** on the backend.
+
+> **1-Click Cloud Deploy:** Click **Deploy to Render** above to spin up both the FastAPI backend (`/docs`) and React frontend automatically from [`render.yaml`](./render.yaml). Or click **Deploy with Vercel** for the frontend (`frontend/`) and set `VITE_API_URL` to your deployed backend URL.
 
 ---
 
